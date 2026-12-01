@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T14:56:20.244Z",
+  "updated": "2026-12-01T14:56:19.439Z",
   "stats": [
     {
       "order": 1,
       "label": "Total Active Members",
       "metric": "Total Active Members",
-      "value": 8045,
+      "value": 7796,
       "color": "Purple",
       "active": true
     },
@@ -13,7 +13,7 @@
       "order": 2,
       "label": "Members With Certification",
       "metric": "Members With Certification",
-      "value": 6285,
+      "value": 6104,
       "color": "Black",
       "active": true
     },
@@ -21,7 +21,7 @@
       "order": 3,
       "label": "New Members This Year",
       "metric": "New Members This Year",
-      "value": 2581,
+      "value": 2589,
       "color": "Orange",
       "active": true
     },
@@ -29,7 +29,7 @@
       "order": 4,
       "label": "New Members This Month",
       "metric": "New Members This Month",
-      "value": 122,
+      "value": 3,
       "color": "Cyan",
       "active": true
     },
@@ -37,7 +37,7 @@
       "order": 10,
       "label": "PMP",
       "metric": "PMP",
-      "value": 6089,
+      "value": 5911,
       "color": "Orange",
       "active": true
     },
@@ -45,7 +45,7 @@
       "order": 11,
       "label": "CAPM",
       "metric": "CAPM",
-      "value": 243,
+      "value": 237,
       "color": "Cyan",
       "active": true
     },
@@ -53,7 +53,7 @@
       "order": 12,
       "label": "PMI-ACP",
       "metric": "PMI-ACP",
-      "value": 234,
+      "value": 224,
       "color": "Black",
       "active": true
     },
@@ -61,7 +61,7 @@
       "order": 13,
       "label": "PMI-RMP",
       "metric": "PMI-RMP",
-      "value": 73,
+      "value": 69,
       "color": "Purple",
       "active": true
     },
@@ -69,7 +69,7 @@
       "order": 14,
       "label": "PgMP",
       "metric": "PgMP",
-      "value": 52,
+      "value": 51,
       "color": "Orange",
       "active": true
     },
@@ -77,7 +77,7 @@
       "order": 15,
       "label": "PMI-CPMAI",
       "metric": "PMI-CPMAI",
-      "value": 42,
+      "value": 41,
       "color": "Cyan",
       "active": true
     },
@@ -85,7 +85,7 @@
       "order": 16,
       "label": "PMI-PBA",
       "metric": "PMI-PBA",
-      "value": 29,
+      "value": 27,
       "color": "Black",
       "active": true
     },
@@ -93,7 +93,7 @@
       "order": 17,
       "label": "PfMP",
       "metric": "PfMP",
-      "value": 24,
+      "value": 23,
       "color": "Purple",
       "active": true
     },
@@ -101,7 +101,7 @@
       "order": 18,
       "label": "PMI-PMOCP",
       "metric": "PMI-PMOCP",
-      "value": 20,
+      "value": 19,
       "color": "Orange",
       "active": true
     },
@@ -109,7 +109,7 @@
       "order": 19,
       "label": "PMO-CP",
       "metric": "PMO-CP",
-      "value": 15,
+      "value": 14,
       "color": "Cyan",
       "active": true
     },
@@ -117,7 +117,7 @@
       "order": 20,
       "label": "PMI-SP",
       "metric": "PMI-SP",
-      "value": 16,
+      "value": 15,
       "color": "Black",
       "active": true
     },
@@ -133,7 +133,7 @@
       "order": 22,
       "label": "CPMAI",
       "metric": "CPMAI",
-      "value": 10,
+      "value": 9,
       "color": "Orange",
       "active": true
     },
