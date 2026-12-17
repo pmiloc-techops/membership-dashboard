@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T14:56:12.584Z",
+  "updated": "2026-12-17T14:56:03.106Z",
   "stats": [
     {
       "order": 1,
       "label": "Total Active Members",
       "metric": "Total Active Members",
-      "value": 7898,
+      "value": 7904,
       "color": "Purple",
       "active": true
     },
@@ -13,7 +13,7 @@
       "order": 2,
       "label": "Members With Certification",
       "metric": "Members With Certification",
-      "value": 6179,
+      "value": 6184,
       "color": "Black",
       "active": true
     },
@@ -21,7 +21,7 @@
       "order": 3,
       "label": "New Members This Year",
       "metric": "New Members This Year",
-      "value": 2659,
+      "value": 2665,
       "color": "Orange",
       "active": true
     },
@@ -29,7 +29,7 @@
       "order": 4,
       "label": "New Members This Month",
       "metric": "New Members This Month",
-      "value": 73,
+      "value": 79,
       "color": "Cyan",
       "active": true
     },
@@ -37,7 +37,7 @@
       "order": 10,
       "label": "PMP",
       "metric": "PMP",
-      "value": 5978,
+      "value": 5982,
       "color": "Orange",
       "active": true
     },
@@ -45,7 +45,7 @@
       "order": 11,
       "label": "CAPM",
       "metric": "CAPM",
-      "value": 242,
+      "value": 243,
       "color": "Cyan",
       "active": true
     },
@@ -125,7 +125,7 @@
       "order": 21,
       "label": "CPBEP",
       "metric": "CPBEP",
-      "value": 11,
+      "value": 12,
       "color": "Purple",
       "active": true
     },
