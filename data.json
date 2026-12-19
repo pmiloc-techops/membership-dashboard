@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T14:56:46.251Z",
+  "updated": "2026-12-19T14:56:04.265Z",
   "stats": [
     {
       "order": 1,
       "label": "Total Active Members",
       "metric": "Total Active Members",
-      "value": 7908,
+      "value": 7912,
       "color": "Purple",
       "active": true
     },
@@ -13,7 +13,7 @@
       "order": 2,
       "label": "Members With Certification",
       "metric": "Members With Certification",
-      "value": 6189,
+      "value": 6194,
       "color": "Black",
       "active": true
     },
@@ -21,7 +21,7 @@
       "order": 3,
       "label": "New Members This Year",
       "metric": "New Members This Year",
-      "value": 2667,
+      "value": 2670,
       "color": "Orange",
       "active": true
     },
@@ -29,7 +29,7 @@
       "order": 4,
       "label": "New Members This Month",
       "metric": "New Members This Month",
-      "value": 81,
+      "value": 84,
       "color": "Cyan",
       "active": true
     },
@@ -37,7 +37,7 @@
       "order": 10,
       "label": "PMP",
       "metric": "PMP",
-      "value": 5987,
+      "value": 5991,
       "color": "Orange",
       "active": true
     },
@@ -77,7 +77,7 @@
       "order": 15,
       "label": "PMI-CPMAI",
       "metric": "PMI-CPMAI",
-      "value": 48,
+      "value": 49,
       "color": "Cyan",
       "active": true
     },
